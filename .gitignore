@@ -1,0 +1,10 @@
+
+gapfinder-backend/.env
+
+gapfinder-frontend/.env
+
+node_modules/
+
+venv/
+
+__pycache__/

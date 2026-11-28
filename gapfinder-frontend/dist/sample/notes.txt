@@ -1,0 +1,17 @@
+Chapter 1 Process Management
+A process is a program in execution. A process moves through states: new, ready, running, waiting and terminated. The operating system keeps a Process Control Block (PCB) for every process, which stores the process id, state, program counter, CPU registers and memory information.
+A context switch happens when the CPU moves from running one process to another. The OS saves the state of the old process in its PCB and loads the state of the next one. Context switching is pure overhead because no useful work is done during the switch.
+A thread is a lightweight unit of execution inside a process. Threads of the same process share code, data and open files, but each thread has its own stack and registers. This makes thread creation and switching cheaper than process creation.
+Chapter 2 CPU Scheduling
+The CPU scheduler picks a process from the ready queue to run. First Come First Served (FCFS) runs processes in arrival order and can cause the convoy effect, where short processes wait behind a long one.
+Shortest Job First (SJF) picks the process with the smallest burst time and gives the minimum average waiting time, but it can starve long processes. Round Robin gives each process a fixed time quantum in turn, which suits time-sharing systems. If the quantum is too large it behaves like FCFS, and if it is too small there are too many context switches.
+Turnaround time is completion time minus arrival time. Waiting time is turnaround time minus burst time.
+Chapter 3 Deadlocks
+A deadlock is a situation where a set of processes are blocked forever because each holds a resource and waits for a resource held by another. Four conditions must hold together: mutual exclusion, hold and wait, no preemption and circular wait.
+Deadlock prevention works by breaking at least one of the four conditions, for example by requiring a process to request all resources at once, which breaks hold and wait.
+Deadlock avoidance uses the Banker's algorithm. Before granting a request, the system checks whether the resulting state is safe, meaning there is some order in which all processes can finish. If the state is unsafe the request is delayed.
+Chapter 4 Memory Management
+Paging divides physical memory into fixed-size frames and logical memory into pages of the same size. A page table maps each page to a frame. Paging removes external fragmentation but can cause internal fragmentation in the last page.
+Segmentation divides memory into variable-sized segments such as code, stack and heap, matching the programmer's view of a program.
+Virtual memory lets a program run even if it is only partly in RAM. When a needed page is not in memory a page fault occurs and the OS loads it from disk. If the system spends more time swapping pages than executing, it is called thrashing.
+Page replacement algorithms such as FIFO, LRU and Optimal decide which page to remove when memory is full. LRU removes the page not used for the longest time.
