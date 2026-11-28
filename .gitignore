@@ -1,10 +1,15 @@
-
-gapfinder-backend/.env
-
-gapfinder-frontend/.env
-
+# Dependencies
 node_modules/
+**/node_modules/
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
 venv/
-
 __pycache__/
+
+# Build files
+dist/
