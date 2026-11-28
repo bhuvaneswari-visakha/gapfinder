@@ -1,0 +1,8 @@
+Unit 1: Process Management
+Topics: process states, process control block, context switching, threads and multithreading.
+Unit 2: CPU Scheduling
+Topics: FCFS, SJF, round robin, priority scheduling, turnaround time and waiting time.
+Unit 3: Deadlocks
+Topics: deadlock conditions, resource allocation graph, deadlock prevention, avoidance with banker's algorithm.
+Unit 4: Memory Management
+Topics: paging, segmentation, virtual memory, page replacement algorithms, thrashing.

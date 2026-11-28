@@ -1,0 +1,10 @@
+Q1. Explain the states of a process with a neat diagram.
+Q2. What is a context switch and why is it considered overhead?
+Q3. Compare FCFS and SJF scheduling. Which gives minimum average waiting time?
+Q4. Explain Round Robin scheduling and the effect of time quantum.
+Q5. State the four necessary conditions for deadlock.
+Q6. Explain the Banker's algorithm for deadlock avoidance.
+Q7. What is a page fault? Explain how it is handled.
+Q8. Explain thrashing and how it can be avoided.
+Q9. Differentiate between paging and segmentation.
+Q10. Explain the LRU page replacement algorithm.

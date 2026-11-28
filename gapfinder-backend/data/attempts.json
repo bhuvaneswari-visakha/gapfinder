@@ -1,0 +1,268 @@
+[
+  {
+    "id": "a1795883153598",
+    "userId": "u1795880476066",
+    "at": "2026-11-28T16:25:53.598Z",
+    "quizId": "quiz_1795883128214",
+    "score": 1,
+    "total": 8,
+    "results": [
+      {
+        "topicId": "t1",
+        "correct": 1,
+        "total": 2
+      },
+      {
+        "topicId": "t2",
+        "correct": 0,
+        "total": 2
+      },
+      {
+        "topicId": "t3",
+        "correct": 0,
+        "total": 2
+      },
+      {
+        "topicId": "t4",
+        "correct": 0,
+        "total": 2
+      }
+    ],
+    "detail": [
+      {
+        "qid": "t1-1",
+        "topicId": "t1",
+        "topicName": "Process Management",
+        "question": "What information is stored in a Process Control Block (PCB)?",
+        "options": [
+          "Only the process id and state",
+          "Process id, state, program counter, CPU registers, and memory information",
+          "Only the thread stack and registers",
+          "The list of all open files and shared code"
+        ],
+        "chosen": 1,
+        "correctIndex": 1,
+        "correct": true,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 1 Process Management",
+          "chunkId": "notes.txt#1"
+        },
+        "explanation": "According to the text, the PCB stores the process id, state, program counter, CPU registers, and memory information."
+      },
+      {
+        "qid": "t1-2",
+        "topicId": "t1",
+        "topicName": "Process Management",
+        "question": "Why is thread creation and switching cheaper than process creation?",
+        "options": [
+          "Because threads do not require a PCB",
+          "Because threads do not have their own registers",
+          "Because threads of the same process share code, data, and open files",
+          "Because threads are not units of execution"
+        ],
+        "chosen": 1,
+        "correctIndex": 2,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 1 Process Management",
+          "chunkId": "notes.txt#1"
+        },
+        "explanation": "The student incorrectly claimed threads lack registers, but the text states threads have their own registers. The correct reason is that threads of the same process share code, data, and open files, which makes them cheaper to create and switch than processes."
+      },
+      {
+        "qid": "t2-3",
+        "topicId": "t2",
+        "topicName": "CPU Scheduling",
+        "question": "What is the primary drawback of the Shortest Job First (SJF) scheduling algorithm?",
+        "options": [
+          "It causes the convoy effect",
+          "It can starve long processes",
+          "It requires a fixed time quantum",
+          "It increases the average waiting time"
+        ],
+        "chosen": 0,
+        "correctIndex": 1,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 2 CPU Scheduling",
+          "chunkId": "notes.txt#2"
+        },
+        "explanation": "The student incorrectly identified the convoy effect, which is associated with FCFS. The text states that SJF's primary drawback is that it can starve long processes."
+      },
+      {
+        "qid": "t2-4",
+        "topicId": "t2",
+        "topicName": "CPU Scheduling",
+        "question": "In Round Robin scheduling, what happens if the time quantum is too small?",
+        "options": [
+          "It behaves like FCFS",
+          "It causes the convoy effect",
+          "There are too many context switches",
+          "It minimizes the average waiting time"
+        ],
+        "chosen": 0,
+        "correctIndex": 2,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 2 CPU Scheduling",
+          "chunkId": "notes.txt#2"
+        },
+        "explanation": "The student incorrectly stated it behaves like FCFS, which happens when the quantum is too large. The text specifies that if the quantum is too small, there are too many context switches."
+      },
+      {
+        "qid": "t3-5",
+        "topicId": "t3",
+        "topicName": "Deadlocks",
+        "question": "Which of the following is a condition that must hold for a deadlock to occur?",
+        "options": [
+          "Dynamic resource allocation",
+          "Circular wait",
+          "Time-sharing",
+          "Process termination"
+        ],
+        "chosen": 0,
+        "correctIndex": 1,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 3 Deadlocks",
+          "chunkId": "notes.txt#3"
+        },
+        "explanation": "The student chose dynamic resource allocation, which is not listed as a condition for deadlock. The text explicitly lists circular wait as one of the four required conditions for a deadlock to occur."
+      },
+      {
+        "qid": "t3-6",
+        "topicId": "t3",
+        "topicName": "Deadlocks",
+        "question": "How does deadlock avoidance using the Banker's algorithm work?",
+        "options": [
+          "It breaks the mutual exclusion condition",
+          "It forces processes to request all resources at once",
+          "It checks if the resulting state is safe before granting a request",
+          "It terminates processes that hold resources for too long"
+        ],
+        "chosen": 1,
+        "correctIndex": 2,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 3 Deadlocks",
+          "chunkId": "notes.txt#3"
+        },
+        "explanation": "The student described a deadlock prevention technique, but the text defines the Banker's algorithm as a deadlock avoidance method that checks if the resulting state is safe before granting a request."
+      },
+      {
+        "qid": "t4-7",
+        "topicId": "t4",
+        "topicName": "Memory Management",
+        "question": "What is the result of a page fault in virtual memory?",
+        "options": [
+          "The system enters a state of thrashing",
+          "The OS loads the needed page from disk",
+          "The page is removed from memory",
+          "The process is terminated"
+        ],
+        "chosen": 0,
+        "correctIndex": 1,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 4 Memory Management",
+          "chunkId": "notes.txt#4"
+        },
+        "explanation": "The student confused a page fault with thrashing, which is a state where the system spends more time swapping than executing. The text defines a page fault as the event where the OS loads the needed page from disk."
+      },
+      {
+        "qid": "t4-8",
+        "topicId": "t4",
+        "topicName": "Memory Management",
+        "question": "Which page replacement algorithm removes the page that has not been used for the longest time?",
+        "options": [
+          "FIFO",
+          "Optimal",
+          "LRU",
+          "Segmentation"
+        ],
+        "chosen": 0,
+        "correctIndex": 2,
+        "correct": false,
+        "citation": {
+          "source": "notes.txt",
+          "section": "Chapter 4 Memory Management",
+          "chunkId": "notes.txt#4"
+        },
+        "explanation": "The student chose FIFO, but the text explicitly defines LRU as the algorithm that removes the page not used for the longest time."
+      }
+    ],
+    "gapReport": [
+      {
+        "topicId": "t1",
+        "name": "Process Management",
+        "examCount": 2,
+        "examWeight": 0.2,
+        "tested": true,
+        "mastery": 0.5,
+        "status": "medium",
+        "correct": 1,
+        "total": 2,
+        "latest": {
+          "correct": 1,
+          "total": 2
+        },
+        "reason": "One question was missed, indicating a partial understanding of the differences between processes and threads."
+      },
+      {
+        "topicId": "t2",
+        "name": "CPU Scheduling",
+        "examCount": 2,
+        "examWeight": 0.2,
+        "tested": true,
+        "mastery": 0,
+        "status": "weak",
+        "correct": 0,
+        "total": 2,
+        "latest": {
+          "correct": 0,
+          "total": 2
+        },
+        "reason": "Both questions were missed, showing a lack of understanding regarding the specific behaviors and drawbacks of different CPU scheduling algorithms."
+      },
+      {
+        "topicId": "t3",
+        "name": "Deadlocks",
+        "examCount": 2,
+        "examWeight": 0.2,
+        "tested": true,
+        "mastery": 0,
+        "status": "weak",
+        "correct": 0,
+        "total": 2,
+        "latest": {
+          "correct": 0,
+          "total": 2
+        },
+        "reason": "Both questions were missed, suggesting confusion between deadlock prevention techniques and deadlock conditions or avoidance algorithms."
+      },
+      {
+        "topicId": "t4",
+        "name": "Memory Management",
+        "examCount": 4,
+        "examWeight": 0.4,
+        "tested": true,
+        "mastery": 0,
+        "status": "weak",
+        "correct": 0,
+        "total": 2,
+        "latest": {
+          "correct": 0,
+          "total": 2
+        },
+        "reason": "Both questions were missed, indicating a failure to grasp the fundamental concepts of virtual memory operations and page replacement strategies."
+      }
+    ]
+  }
+]

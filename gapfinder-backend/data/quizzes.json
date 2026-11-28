@@ -1,0 +1,164 @@
+{
+  "quiz_1795883128214": [
+    {
+      "qid": "t1-1",
+      "topicId": "t1",
+      "topicName": "Process Management",
+      "question": "What information is stored in a Process Control Block (PCB)?",
+      "options": [
+        "Only the process id and state",
+        "Process id, state, program counter, CPU registers, and memory information",
+        "Only the thread stack and registers",
+        "The list of all open files and shared code"
+      ],
+      "correctIndex": 1,
+      "explanation": "According to the text, the PCB stores the process id, state, program counter, CPU registers, and memory information.",
+      "sourceText": "A process is a program in execution. A process moves through states: new, ready, running, waiting and terminated. The operating system keeps a Process Control Block (PCB) for every process, which stores the process id, state, program counter, CPU registers and memory information.\nA context switch happens when the CPU moves from running one process to another. The OS saves the state of the old process in its PCB and loads the state of the next one. Context switching is pure overhead because no useful work is done during the switch.\nA thread is a lightweight unit of execution inside a process. Threads of the same process share code, data and open files, but each thread has its own stack and registers. This makes thread creation and switching cheaper than process creation.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 1 Process Management",
+        "chunkId": "notes.txt#1"
+      }
+    },
+    {
+      "qid": "t1-2",
+      "topicId": "t1",
+      "topicName": "Process Management",
+      "question": "Why is thread creation and switching cheaper than process creation?",
+      "options": [
+        "Because threads do not require a PCB",
+        "Because threads do not have their own registers",
+        "Because threads of the same process share code, data, and open files",
+        "Because threads are not units of execution"
+      ],
+      "correctIndex": 2,
+      "explanation": "The text states that threads share code, data, and open files, which makes thread creation and switching cheaper than process creation.",
+      "sourceText": "A process is a program in execution. A process moves through states: new, ready, running, waiting and terminated. The operating system keeps a Process Control Block (PCB) for every process, which stores the process id, state, program counter, CPU registers and memory information.\nA context switch happens when the CPU moves from running one process to another. The OS saves the state of the old process in its PCB and loads the state of the next one. Context switching is pure overhead because no useful work is done during the switch.\nA thread is a lightweight unit of execution inside a process. Threads of the same process share code, data and open files, but each thread has its own stack and registers. This makes thread creation and switching cheaper than process creation.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 1 Process Management",
+        "chunkId": "notes.txt#1"
+      }
+    },
+    {
+      "qid": "t2-3",
+      "topicId": "t2",
+      "topicName": "CPU Scheduling",
+      "question": "What is the primary drawback of the Shortest Job First (SJF) scheduling algorithm?",
+      "options": [
+        "It causes the convoy effect",
+        "It can starve long processes",
+        "It requires a fixed time quantum",
+        "It increases the average waiting time"
+      ],
+      "correctIndex": 1,
+      "explanation": "The text notes that while SJF provides the minimum average waiting time, it can starve long processes.",
+      "sourceText": "The CPU scheduler picks a process from the ready queue to run. First Come First Served (FCFS) runs processes in arrival order and can cause the convoy effect, where short processes wait behind a long one.\nShortest Job First (SJF) picks the process with the smallest burst time and gives the minimum average waiting time, but it can starve long processes. Round Robin gives each process a fixed time quantum in turn, which suits time-sharing systems. If the quantum is too large it behaves like FCFS, and if it is too small there are too many context switches.\nTurnaround time is completion time minus arrival time. Waiting time is turnaround time minus burst time.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 2 CPU Scheduling",
+        "chunkId": "notes.txt#2"
+      }
+    },
+    {
+      "qid": "t2-4",
+      "topicId": "t2",
+      "topicName": "CPU Scheduling",
+      "question": "In Round Robin scheduling, what happens if the time quantum is too small?",
+      "options": [
+        "It behaves like FCFS",
+        "It causes the convoy effect",
+        "There are too many context switches",
+        "It minimizes the average waiting time"
+      ],
+      "correctIndex": 2,
+      "explanation": "The text states that if the quantum is too small in Round Robin, there are too many context switches.",
+      "sourceText": "The CPU scheduler picks a process from the ready queue to run. First Come First Served (FCFS) runs processes in arrival order and can cause the convoy effect, where short processes wait behind a long one.\nShortest Job First (SJF) picks the process with the smallest burst time and gives the minimum average waiting time, but it can starve long processes. Round Robin gives each process a fixed time quantum in turn, which suits time-sharing systems. If the quantum is too large it behaves like FCFS, and if it is too small there are too many context switches.\nTurnaround time is completion time minus arrival time. Waiting time is turnaround time minus burst time.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 2 CPU Scheduling",
+        "chunkId": "notes.txt#2"
+      }
+    },
+    {
+      "qid": "t3-5",
+      "topicId": "t3",
+      "topicName": "Deadlocks",
+      "question": "Which of the following is a condition that must hold for a deadlock to occur?",
+      "options": [
+        "Dynamic resource allocation",
+        "Circular wait",
+        "Time-sharing",
+        "Process termination"
+      ],
+      "correctIndex": 1,
+      "explanation": "The text lists four conditions for deadlock, one of which is circular wait.",
+      "sourceText": "A deadlock is a situation where a set of processes are blocked forever because each holds a resource and waits for a resource held by another. Four conditions must hold together: mutual exclusion, hold and wait, no preemption and circular wait.\nDeadlock prevention works by breaking at least one of the four conditions, for example by requiring a process to request all resources at once, which breaks hold and wait.\nDeadlock avoidance uses the Banker's algorithm. Before granting a request, the system checks whether the resulting state is safe, meaning there is some order in which all processes can finish. If the state is unsafe the request is delayed.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 3 Deadlocks",
+        "chunkId": "notes.txt#3"
+      }
+    },
+    {
+      "qid": "t3-6",
+      "topicId": "t3",
+      "topicName": "Deadlocks",
+      "question": "How does deadlock avoidance using the Banker's algorithm work?",
+      "options": [
+        "It breaks the mutual exclusion condition",
+        "It forces processes to request all resources at once",
+        "It checks if the resulting state is safe before granting a request",
+        "It terminates processes that hold resources for too long"
+      ],
+      "correctIndex": 2,
+      "explanation": "The text explains that the Banker's algorithm checks if the resulting state is safe before granting a resource request.",
+      "sourceText": "A deadlock is a situation where a set of processes are blocked forever because each holds a resource and waits for a resource held by another. Four conditions must hold together: mutual exclusion, hold and wait, no preemption and circular wait.\nDeadlock prevention works by breaking at least one of the four conditions, for example by requiring a process to request all resources at once, which breaks hold and wait.\nDeadlock avoidance uses the Banker's algorithm. Before granting a request, the system checks whether the resulting state is safe, meaning there is some order in which all processes can finish. If the state is unsafe the request is delayed.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 3 Deadlocks",
+        "chunkId": "notes.txt#3"
+      }
+    },
+    {
+      "qid": "t4-7",
+      "topicId": "t4",
+      "topicName": "Memory Management",
+      "question": "What is the result of a page fault in virtual memory?",
+      "options": [
+        "The system enters a state of thrashing",
+        "The OS loads the needed page from disk",
+        "The page is removed from memory",
+        "The process is terminated"
+      ],
+      "correctIndex": 1,
+      "explanation": "The text states that when a needed page is not in memory, a page fault occurs and the OS loads it from disk.",
+      "sourceText": "Paging divides physical memory into fixed-size frames and logical memory into pages of the same size. A page table maps each page to a frame. Paging removes external fragmentation but can cause internal fragmentation in the last page.\nSegmentation divides memory into variable-sized segments such as code, stack and heap, matching the programmer's view of a program.\nVirtual memory lets a program run even if it is only partly in RAM. When a needed page is not in memory a page fault occurs and the OS loads it from disk. If the system spends more time swapping pages than executing, it is called thrashing.\nPage replacement algorithms such as FIFO, LRU and Optimal decide which page to remove when memory is full. LRU removes the page not used for the longest time.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 4 Memory Management",
+        "chunkId": "notes.txt#4"
+      }
+    },
+    {
+      "qid": "t4-8",
+      "topicId": "t4",
+      "topicName": "Memory Management",
+      "question": "Which page replacement algorithm removes the page that has not been used for the longest time?",
+      "options": [
+        "FIFO",
+        "Optimal",
+        "LRU",
+        "Segmentation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The text defines LRU (Least Recently Used) as the algorithm that removes the page not used for the longest time.",
+      "sourceText": "Paging divides physical memory into fixed-size frames and logical memory into pages of the same size. A page table maps each page to a frame. Paging removes external fragmentation but can cause internal fragmentation in the last page.\nSegmentation divides memory into variable-sized segments such as code, stack and heap, matching the programmer's view of a program.\nVirtual memory lets a program run even if it is only partly in RAM. When a needed page is not in memory a page fault occurs and the OS loads it from disk. If the system spends more time swapping pages than executing, it is called thrashing.\nPage replacement algorithms such as FIFO, LRU and Optimal decide which page to remove when memory is full. LRU removes the page not used for the longest time.",
+      "citation": {
+        "source": "notes.txt",
+        "section": "Chapter 4 Memory Management",
+        "chunkId": "notes.txt#4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "topics": [
+    {
+      "id": "t1",
+      "name": "Process Management",
+      "subtopics": [
+        "process states",
+        "process control block",
+        "context switching",
+        "threads and multithreading"
+      ],
+      "examCount": 2,
+      "examWeight": 0.2
+    },
+    {
+      "id": "t2",
+      "name": "CPU Scheduling",
+      "subtopics": [
+        "FCFS",
+        "SJF",
+        "round robin",
+        "priority scheduling",
+        "turnaround time and waiting time"
+      ],
+      "examCount": 2,
+      "examWeight": 0.2
+    },
+    {
+      "id": "t3",
+      "name": "Deadlocks",
+      "subtopics": [
+        "deadlock conditions",
+        "resource allocation graph",
+        "deadlock prevention",
+        "avoidance with banker's algorithm"
+      ],
+      "examCount": 2,
+      "examWeight": 0.2
+    },
+    {
+      "id": "t4",
+      "name": "Memory Management",
+      "subtopics": [
+        "paging",
+        "segmentation",
+        "virtual memory",
+        "page replacement algorithms",
+        "thrashing"
+      ],
+      "examCount": 4,
+      "examWeight": 0.4
+    }
+  ],
+  "paperQuestions": [
+    {
+      "question": "Q1. Explain the states of a process with a neat diagram.",
+      "topicId": "t1"
+    },
+    {
+      "question": "Q2. What is a context switch and why is it considered overhead?",
+      "topicId": "t1"
+    },
+    {
+      "question": "Q3. Compare FCFS and SJF scheduling. Which gives minimum average waiting time?",
+      "topicId": "t2"
+    },
+    {
+      "question": "Q4. Explain Round Robin scheduling and the effect of time quantum.",
+      "topicId": "t2"
+    },
+    {
+      "question": "Q5. State the four necessary conditions for deadlock.",
+      "topicId": "t3"
+    },
+    {
+      "question": "Q6. Explain the Banker's algorithm for deadlock avoidance.",
+      "topicId": "t3"
+    },
+    {
+      "question": "Q7. What is a page fault? Explain how it is handled.",
+      "topicId": "t4"
+    },
+    {
+      "question": "Q8. Explain thrashing and how it can be avoided.",
+      "topicId": "t4"
+    },
+    {
+      "question": "Q9. Differentiate between paging and segmentation.",
+      "topicId": "t4"
+    },
+    {
+      "question": "Q10. Explain the LRU page replacement algorithm.",
+      "topicId": "t4"
+    }
+  ]
+}
